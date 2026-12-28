@@ -48,7 +48,11 @@ PERIODO_ADC = 1.0
 # Línea BLANCA sobre fondo NEGRO.
 # Si el sensor IR devuelve 1 sobre la línea blanca, dejar en False.
 # Si devuelve 0 sobre la línea blanca, poner True. (Calibrar en el robot real.)
+# NOTA: la lógica de Freenove (car.py) está pensada para línea NEGRA sobre fondo
+# blanco, por lo que con nuestra pista lo más probable es que haya que poner True.
 INVERTIR_INFRARROJOS = False
 
-# Versión de la placa (afecta al coeficiente de tensión del ADC)
+# Versión de la placa (afecta al coeficiente de tensión del ADC).
+# Solo la usa el ADC simulado: el ADC real no admite parámetros (ADC()) y la lee
+# de params.json. Por eso en el código se debe crear siempre con ADC().
 PCB_VERSION = 1
