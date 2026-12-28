@@ -37,7 +37,7 @@ pip install -r requirements.txt
 ## Estado
 
 - [x] Fase 1: estructura del proyecto
-- [ ] Fase 2: drivers simulados (infrarrojos, servo)
+- [x] Fase 2: drivers simulados (infrarrojos, servo)
 - [ ] Fase 3: web de control manual con hilos
 - [ ] Fase 4: modo automático
 - [ ] Fase 5: sigue-líneas
