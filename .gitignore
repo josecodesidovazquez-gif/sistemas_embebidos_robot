@@ -1,0 +1,25 @@
+# Documentación del profesor (PDFs)
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Editores / IDE
+.vscode/
+.idea/
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Logs y temporales
+*.log
+*.tmp
